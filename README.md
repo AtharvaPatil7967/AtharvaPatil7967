@@ -36,3 +36,117 @@ Passionate about building AI-driven applications that solve real-world problems 
 <br>
 
 ---
+
+## 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/atharva-patil-732055374">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:atharvapatil2179@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/AtharvaPatil7967">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/1agX5SB06w/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+# 💻 Tech Stack
+
+<div align="center">
+
+### 👨‍💻 Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,java,mysql"/>
+</p>
+
+### 🤖 AI • Machine Learning • Data Science
+
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
+</p>
+
+<p>
+
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+
+</p>
+
+### ⚙ Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,flask"/>
+</p>
+
+### 🗄 Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres"/>
+</p>
+
+### 📊 Data Analytics
+
+<p>
+
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+
+</p>
+
+### 🛠 Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux"/>
+</p>
+
+</div>
+
+---
+
+# 🧠 AI Expertise
+
+<div align="center">
+
+| Domain | Skills |
+|:-------|:-------|
+| 🤖 Machine Learning | Supervised Learning, Unsupervised Learning, Feature Engineering |
+| 👁 Computer Vision | CNN, MobileNetV2, Image Classification |
+| 📊 Data Analytics | EDA, Data Visualization, Dashboard Development |
+| 📈 Forecasting | Time Series Forecasting, Predictive Modeling |
+| 🚀 Deployment | FastAPI, Streamlit, REST APIs |
+| 🧩 Clustering | K-Means, GMM, DBSCAN, Agglomerative |
+| 🧠 AI | Deep Learning, Generative AI *(Learning)*, Agentic AI *(Learning)* |
+
+</div>
+
+---
+
+# ⚡ Languages & Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,java,tensorflow,pytorch,fastapi,flask,mysql,mongodb,git,github,docker,vscode,linux"/>
+</p>
+
+---
