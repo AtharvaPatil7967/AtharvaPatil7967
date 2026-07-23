@@ -150,3 +150,81 @@ Passionate about building AI-driven applications that solve real-world problems 
 </p>
 
 ---
+
+# 🚀 Featured Projects
+
+<table>
+<tr>
+
+<td width="50%">
+
+### 🌱 Krishi Mitra AI
+
+AI-powered smart agriculture assistant for farmers featuring tomato disease detection, market price analysis, multilingual chatbot, and intelligent crop support.
+
+**Tech Stack**
+
+`Python` `TensorFlow` `FastAPI` `CNN` `OpenCV`
+
+🔗 Repository
+
+https://github.com/AtharvaPatil7967/Krishi-Mitra-AI
+
+</td>
+
+<td width="50%">
+
+### 📈 Commodity Price Forecasting
+
+Machine Learning system for forecasting agricultural commodity prices using multiple regression and time-series models.
+
+**Tech Stack**
+
+`Python` `Pandas` `Scikit-Learn` `XGBoost`
+
+🔗 Repository
+
+https://github.com/AtharvaPatil7967/Commodity-Price-Forecasting
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%">
+
+### 📊 Customer Analytics Dashboard
+
+Interactive customer segmentation dashboard using RFM Analysis and clustering algorithms for business insights.
+
+**Tech Stack**
+
+`Python` `Streamlit` `Pandas` `Scikit-Learn`
+
+🔗 Repository
+
+https://github.com/AtharvaPatil7967/ECommerce-Customer-Analytics
+
+</td>
+
+<td width="50%">
+
+### 📦 Inventory Management System
+
+AI-assisted inventory management application designed to streamline stock monitoring and inventory operations.
+
+**Tech Stack**
+
+`HTML` `CSS` `JavaScript`
+
+🔗 Repository
+
+https://github.com/AtharvaPatil7967/Inventory-Management-System
+
+</td>
+
+</tr>
+</table>
+
+---
