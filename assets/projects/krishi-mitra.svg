@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 192" role="img" aria-labelledby="title desc">
+  <title id="title">Krishi Mitra AI 2 · Field study</title>
+  <desc id="desc">Original illustration of a seedling between contour lines of farmland at sunrise.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="900" height="192" rx="18"/></clipPath>
+    <radialGradient id="sky" r="74%">
+      <stop stop-color="#39D353" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#161B22" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#C9E7FF" opacity=".16"/>
+    </pattern>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#FFE2A1"/><stop offset="1" stop-color="#F49A32"/>
+    </linearGradient>
+    <linearGradient id="leaf" x2=".3" y2="1">
+      <stop stop-color="#C0F66E"/><stop offset="1" stop-color="#39D353"/>
+    </linearGradient>
+    <linearGradient id="crop">
+      <stop stop-color="#39D353" stop-opacity=".12"/><stop offset=".5" stop-color="#4FEE98"/>
+      <stop offset="1" stop-color="#39D353" stop-opacity=".12"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="192" fill="#10161F"/>
+    <rect width="900" height="192" fill="url(#sky)"/>
+    <rect width="900" height="192" fill="url(#dots)"/>
+    <g fill="none" stroke="#F4BD60">
+      <circle cx="450" cy="111" r="97" opacity=".25" stroke-dasharray="2 5"/>
+      <circle cx="450" cy="111" r="84" opacity=".32"/>
+      <path d="M259 56h64m-42 6h63m197-23h40m-17 6h59M130 80h105m455-10h73" opacity=".6"/>
+    </g>
+    <circle cx="450" cy="111" r="75" fill="url(#sun)"/>
+    <path fill="#24513C" d="M0 102Q142 54 277 104T515 110Q600 71 721 98T900 91V192H0Z"/>
+    <path fill="#173D33" d="M0 116Q99 142 237 110T485 124Q666 151 815 93L900 104V192H0Z"/>
+    <path fill="#102622" d="M0 103Q152 99 294 136T638 127Q783 93 900 119V192H0Z"/>
+    <g fill="none" stroke="url(#crop)" stroke-width="1.6">
+      <path d="M-20 104Q146 96 321 139T660 123Q800 94 920 126"/>
+      <path d="M-20 111Q146 102 321 143T660 129Q800 103 920 132"/>
+      <path d="M-20 118Q146 108 321 147T660 135Q800 112 920 138"/>
+      <path d="M-20 125Q146 114 321 151T660 141Q800 121 920 144"/>
+      <path d="M-20 132Q146 120 321 155T660 147Q800 130 920 150"/>
+      <path d="M-20 139Q146 126 321 159T660 153Q800 139 920 156"/>
+      <path d="M-20 146Q146 132 321 163T660 159Q800 148 920 162"/>
+      <path d="M-20 153Q146 138 321 167T660 165Q800 157 920 168"/>
+      <path d="M-20 160Q146 144 321 171T660 171Q800 166 920 174"/>
+      <path d="M-20 167Q146 150 321 175T660 177Q800 175 920 180"/>
+    </g>
+    <path d="M316 192Q408 146 450 151T607 192Z" fill="#11231E"/>
+    <path d="M446 171Q464 79 519 58M452 137Q433 90 381 89" fill="none" stroke="#123E2A" stroke-width="10"/>
+    <path d="M452 105Q450 35 536 42Q525 110 452 105ZM448 128Q380 135 363 78Q439 69 448 128Z" fill="url(#leaf)" stroke="#113A29" stroke-width="4"/>
+    <path d="M452 105Q481 69 521 54Q491 94 452 105M448 128Q420 104 380 89Q405 121 448 128" fill="#1CA34E"/>
+    <path d="M448 164Q454 89 513 58M451 137Q431 104 383 91" stroke="#196038" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <g fill="#FFE1A0"><circle cx="216" cy="74" r="3"/><circle cx="662" cy="58" r="3"/><circle cx="716" cy="80" r="2"/></g>
+    <path d="M24 40V24H40M860 24H876V40M876 152V168H860M40 168H24V152" fill="none" stroke="#39D353" stroke-width="2" opacity=".8"/>
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 192" role="img" aria-labelledby="title desc">
+  <title id="title">Cracking the Daily · Problem solving</title>
+  <desc id="desc">Original illustration of a path across isometric blocks between two code brackets.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="900" height="192" rx="18"/></clipPath>
+    <radialGradient id="sky" r="74%">
+      <stop stop-color="#58A6FF" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#161B22" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#C9E7FF" opacity=".16"/>
+    </pattern>
+    <linearGradient id="wire">
+      <stop stop-color="#58A6FF"/><stop offset=".5" stop-color="#31E5DA"/><stop offset="1" stop-color="#39D353"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="192" fill="#10161F"/>
+    <rect width="900" height="192" fill="url(#sky)"/>
+    <rect width="900" height="192" fill="url(#dots)"/>
+    <g fill="none" stroke="url(#wire)">
+      <path d="M0 80H94L134 120H267M0 92H89L129 132H300M0 104H84L124 144H254M900 63H778L741 100H648M900 75H783L746 112H662M900 87H788L751 124H681" opacity=".45"/>
+      <path d="M189 62L154 96L189 130M711 62L746 96L711 130" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M220 168L462 47L681 156M267 180L481 73L698 181" stroke-dasharray="4 5" opacity=".4"/>
+    </g>
+    <g transform="translate(278 130)" stroke="#58A6FF" stroke-width="1.5" stroke-linejoin="round">
+      <path fill="#101D30" d="M-38 0L0 20L38 0V26L0 46L-38 26Z"/>
+      <path d="M0 20V46M-38 13L0 33L38 13" opacity=".55" fill="none"/>
+      <path fill="#58A6FF" fill-opacity=".32" d="M-38 0L0-20L38 0L0 20Z"/>
+    </g>
+    <g transform="translate(364 96)" stroke="#46BAF7" stroke-width="1.5" stroke-linejoin="round">
+      <path fill="#101D30" d="M-38 0L0 20L38 0V26L0 46L-38 26Z"/>
+      <path d="M0 20V46M-38 13L0 33L38 13" opacity=".55" fill="none"/>
+      <path fill="#46BAF7" fill-opacity=".32" d="M-38 0L0-20L38 0L0 20Z"/>
+    </g>
+    <g transform="translate(450 114)" stroke="#33D3EA" stroke-width="1.5" stroke-linejoin="round">
+      <path fill="#101D30" d="M-38 0L0 20L38 0V26L0 46L-38 26Z"/>
+      <path d="M0 20V46M-38 13L0 33L38 13" opacity=".55" fill="none"/>
+      <path fill="#33D3EA" fill-opacity=".32" d="M-38 0L0-20L38 0L0 20Z"/>
+    </g>
+    <g transform="translate(536 75)" stroke="#20D5B2" stroke-width="1.5" stroke-linejoin="round">
+      <path fill="#101D30" d="M-38 0L0 20L38 0V26L0 46L-38 26Z"/>
+      <path d="M0 20V46M-38 13L0 33L38 13" opacity=".55" fill="none"/>
+      <path fill="#20D5B2" fill-opacity=".32" d="M-38 0L0-20L38 0L0 20Z"/>
+    </g>
+    <g transform="translate(622 43)" stroke="#39D353" stroke-width="1.5" stroke-linejoin="round">
+      <path fill="#101D30" d="M-38 0L0 20L38 0V26L0 46L-38 26Z"/>
+      <path d="M0 20V46M-38 13L0 33L38 13" opacity=".55" fill="none"/>
+      <path fill="#39D353" fill-opacity=".32" d="M-38 0L0-20L38 0L0 20Z"/>
+    </g>
+    <path d="M278 130L364 96L450 114L536 75L622 43" stroke="url(#wire)" stroke-width="4" fill="none"/>
+    <g stroke="#0B2130" stroke-width="3" fill="#A8F8FF">
+      <circle cx="278" cy="130" r="7"/><circle cx="364" cy="96" r="7"/><circle cx="450" cy="114" r="7"/><circle cx="536" cy="75" r="7"/>
+      <circle cx="622" cy="43" r="13" fill="#39D353"/>
+    </g>
+    <path d="M616 43l4 4 8-9" stroke="#092118" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M24 40V24H40M860 24H876V40M876 152V168H860M40 168H24V152" fill="none" stroke="#58A6FF" stroke-width="2" opacity=".8"/>
+  </g>
+</svg>

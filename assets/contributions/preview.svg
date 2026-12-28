@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 202">
+  <title>Contribution calendar design placeholder without data</title>
+  <defs>
+    <pattern id="cells" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="12" height="12" rx="3" fill="#25333e"/></pattern>
+    <linearGradient id="edge"><stop stop-color="#39D353"/><stop offset=".52" stop-color="#14B8A6"/><stop offset="1" stop-color="#58A6FF"/></linearGradient>
+  </defs>
+  <rect width="900" height="202" rx="16" fill="#0D1117"/>
+  <path stroke="url(#edge)" stroke-width="3" d="M24 2H876"/>
+  <g font-family="Consolas,monospace" font-size="31" font-weight="bold">
+    <text x="32" y="47" fill="#39D353">&gt;_ AI COMMAND CENTER</text>
+    <text x="866" y="47" text-anchor="end" fill="#c9d1d9">PLACEHOLDER</text>
+    <rect x="32" y="64" width="844" height="108" fill="url(#cells)"/>
+    <rect x="235" y="89" width="430" height="55" rx="10" fill="#161B22" stroke="#435061"/>
+    <text x="450" y="125" text-anchor="middle" fill="#e6edf3">No activity data</text>
+  </g>
+</svg>

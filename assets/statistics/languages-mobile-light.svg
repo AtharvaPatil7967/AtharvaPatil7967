@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420" role="img" aria-labelledby="title desc">
+<title id="title">Language mix</title><desc id="desc">Share of 5,681,912 source bytes, not proficiency. TypeScript 2,533,104 bytes, Python 1,781,185 bytes, Jupyter Notebook 673,794 bytes, JavaScript 308,978 bytes, CSS 181,465 bytes, HTML 73,032 bytes, C++ 68,510 bytes, PLpgSQL 30,215 bytes, PowerShell 27,173 bytes, Dockerfile 3,214 bytes, Batchfile 604 bytes, Shell 354 bytes, VBScript 284 bytes</desc>
+<style>text{font-family:system-ui,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x=".75" y=".75" width="498.5" height="418.5" rx="20" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="1.5"/>
+<path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18" transform="translate(27 24)" fill="none" stroke="#7248C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="67" y="46" font-size="28" font-weight="650" class="" fill="#182330" text-anchor="start">Language mix</text>
+<text x="28" y="79" font-size="21" font-weight="450" class="" fill="#46576A" text-anchor="start">Source bytes · 9 repos</text>
+<rect x="28.000" y="103.000" width="197.944" height="29.000" rx="0" fill="#147C33"/>
+<rect x="28.000" y="161.000" width="15.000" height="15.000" rx="4" fill="#147C33"/>
+<text x="56" y="177" font-size="21" font-weight="450" class="small" fill="#182330" text-anchor="start">TypeScript</text>
+<text x="472" y="177" font-size="22" font-weight="620" class="small" fill="#182330" text-anchor="end">44.58%</text>
+<rect x="225.944" y="103.000" width="139.187" height="29.000" rx="0" fill="#0969DA"/>
+<rect x="28.000" y="204.000" width="15.000" height="15.000" rx="4" fill="#0969DA"/>
+<text x="56" y="220" font-size="21" font-weight="450" class="small" fill="#182330" text-anchor="start">Python</text>
+<text x="472" y="220" font-size="22" font-weight="620" class="small" fill="#182330" text-anchor="end">31.35%</text>
+<rect x="365.130" y="103.000" width="52.652" height="29.000" rx="0" fill="#7248C4"/>
+<rect x="28.000" y="247.000" width="15.000" height="15.000" rx="4" fill="#7248C4"/>
+<text x="56" y="263" font-size="21" font-weight="450" class="small" fill="#182330" text-anchor="start">Jupyter Notebook</text>
+<text x="472" y="263" font-size="22" font-weight="620" class="small" fill="#182330" text-anchor="end">11.86%</text>
+<rect x="417.782" y="103.000" width="24.144" height="29.000" rx="0" fill="#087D73"/>
+<rect x="28.000" y="290.000" width="15.000" height="15.000" rx="4" fill="#087D73"/>
+<text x="56" y="306" font-size="21" font-weight="450" class="small" fill="#182330" text-anchor="start">JavaScript</text>
+<text x="472" y="306" font-size="22" font-weight="620" class="small" fill="#182330" text-anchor="end">5.44%</text>
+<rect x="441.927" y="103.000" width="14.180" height="29.000" rx="0" fill="#AA5A0A"/>
+<rect x="28.000" y="333.000" width="15.000" height="15.000" rx="4" fill="#AA5A0A"/>
+<text x="56" y="349" font-size="21" font-weight="450" class="small" fill="#182330" text-anchor="start">CSS</text>
+<text x="472" y="349" font-size="22" font-weight="620" class="small" fill="#182330" text-anchor="end">3.19%</text>
+<rect x="456.107" y="103.000" width="15.893" height="29.000" rx="0" fill="#576C80"/>
+<rect x="28.000" y="376.000" width="15.000" height="15.000" rx="4" fill="#576C80"/>
+<text x="56" y="392" font-size="21" font-weight="450" class="small" fill="#182330" text-anchor="start">Other</text>
+<text x="472" y="392" font-size="22" font-weight="620" class="small" fill="#182330" text-anchor="end">3.58%</text>
+</svg>
