@@ -1,4 +1,20 @@
-## <img src="assets/icons/calendar.svg" width="21" alt=""> `01 /` Contribution calendar
+<table>
+  <tr>
+    <td width="30%" align="left" valign="middle">
+      <img src="assets/avatar/atharva.png" width="196" alt="Illustrated portrait of Atharva Patil wearing glasses against an emerald glow">
+    </td>
+    <td width="640" align="left" valign="middle">
+      <h2>Atharva Patil</h2>
+      <p><strong>AI &amp; Data Science Developer | AI Engineer Aspirant</strong><br>
+      Pune, Maharashtra, India<br>
+      B.E. Artificial Intelligence &amp; Data Science · MMCOE, Pune</p>
+      <p>I build tools that help farmers compare crop prices and students plan their study time.</p>
+      <a href="https://github.com/AtharvaPatil7967">GitHub</a> · <a href="https://www.linkedin.com/in/atharva-patil-732055374/">LinkedIn</a>
+    </td>
+  </tr>
+</table>
+
+## <img src="assets/icons/calendar.svg" width="21" alt=""> Contribution calendar
 
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/contributions/contribution-static-dark.svg">
@@ -8,17 +24,70 @@
   <img width="100%" src="assets/contributions/contribution-static-light.svg" alt="Atharva Patil’s GitHub contributions by week. Darker greens in light mode and brighter greens in dark mode indicate more activity.">
 </picture>
 
-<p align="center"><img src="assets/avatar/atharva.png" width="184" alt="Illustrated portrait of Atharva Patil wearing glasses against an emerald glow"></p>
+## <img src="assets/icons/code.svg" width="21" alt=""> Technology stack
 
-<h1 align="center">Atharva Patil</h1>
-<p align="center"><strong>AI &amp; Data Science Developer | AI Engineer Aspirant</strong><br>Pune, Maharashtra, India</p>
+| Area | Tools and methods I’ve used |
+| --- | --- |
+| <img src="assets/icons/lucide/code-xml.svg" width="20" alt=""> Languages | Python, C++, TypeScript, JavaScript, SQL |
+| <img src="assets/icons/lucide/brain-circuit.svg" width="20" alt=""> Machine learning & deep learning | scikit-learn, XGBoost, TensorFlow, MobileNetV2 |
+| <img src="assets/icons/lucide/messages-square.svg" width="20" alt=""> AI assistants | Document retrieval, source attribution, rule-based guidance |
+| <img src="assets/icons/lucide/chart-no-axes-combined.svg" width="20" alt=""> Data science & analytics | NumPy, pandas, Matplotlib, time series, clustering |
+| <img src="assets/icons/lucide/panels-top-left.svg" width="20" alt=""> Backend & full stack | FastAPI, React, Next.js, Streamlit |
+| <img src="assets/icons/lucide/database.svg" width="20" alt=""> Databases | PostgreSQL, Prisma, Supabase |
+| <img src="assets/icons/lucide/cloud.svg" width="20" alt=""> DevOps & cloud | Git, GitHub, Vercel |
 
-I build AI tools that help people make decisions, from comparing when to sell a crop to planning a study week. I’m especially interested in how an application can show the evidence behind a recommendation.
+**Currently exploring** · Generative AI and agentic AI.
 
-**B.E. Artificial Intelligence & Data Science**<br>
-Marathwada Mitra Mandal's College of Engineering, Pune
+## <img src="assets/icons/folder.svg" width="21" alt=""> Featured projects
 
-## <img src="assets/icons/trend.svg" width="21" alt=""> `02 /` GitHub analytics
+### [Krishi Mitra AI 2](https://github.com/AtharvaPatil7967/Krishi-Mitra-AI-2)
+
+**Applied AI for agriculture** · Flagship project
+
+![Illustration of a seedling above rows of farmland at sunrise](assets/projects/krishi-mitra.svg)
+
+A farmer deciding when to sell needs to weigh market prices against transport costs. I built a decision-support tool that lets farmers test those trade-offs using historical market data and their own assumptions.
+
+- Replay historical forecasts for Pune district markets and compare selling scenarios.
+- Estimate irrigation needs and compare crop costs against expected returns.
+- Screen leaf images in a research prototype that can withhold an uncertain result.
+- Look up agricultural guidance with citations. The interface supports English, Hindi and Marathi.
+
+`Python` `FastAPI` `scikit-learn` `XGBoost` `React` `TypeScript`
+
+### [RoutineOS 2.0](https://github.com/AtharvaPatil7967/RoutineOS---2.0)
+
+**Personal productivity & behavioral analytics**
+
+![Illustration of a clock between a crescent moon and a sun on intersecting orbits](assets/projects/routineos.svg)
+
+A weekly total can hide the gap between a plan and what actually happened. I built RoutineOS to compare daily plans with recorded activity and use that evidence to plan the next week.
+
+- Log study sessions and sleep alongside daily routines.
+- Compare planned and recorded activity on a calendar.
+- Track streaks for individual activities.
+- Compare one week with the previous week to spot changes in study time.
+
+`TypeScript` `Next.js` `React` `Prisma` `PostgreSQL`
+
+### [Cracking the Daily](https://github.com/AtharvaPatil7967/cracking-the-daily)
+
+**Data structures & algorithms**<br>
+Public repository
+
+![Illustration of a path connecting five blocks between code brackets](assets/projects/cracking-the-daily.svg)
+
+I aim to solve one problem a day. To make earlier solutions easier to revisit, I keep each C++ implementation beside its problem statement and index the collection by topic.
+
+- Trace pointer changes in [linked lists](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/main/0002-add-two-numbers).
+- Revisit how to find [the median of two sorted arrays](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/main/0004-median-of-two-sorted-arrays).
+- Browse patterns across hash tables, sliding windows and dynamic programming.
+
+**95 distinct problems** as of 27 December 2026, counting each numbered folder with a C++ file and README once.
+
+`C++` `Git` `GitHub`
+
+## <img src="assets/icons/trend.svg" width="21" alt=""> GitHub intelligence dashboard
 
 <!-- profile:begin -->
 <picture>
@@ -60,90 +129,3 @@ I averaged **8.05 contributions per active day**.
 
 <sub>Snapshot through 28 Dec 2026 · Activity follows the public calendar. Repository and authorship figures are public totals at retrieval. Language shares measure source bytes.</sub>
 <!-- profile:end -->
-
-## <img src="assets/icons/code.svg" width="21" alt=""> `03 /` Technology stack
-
-| Area | Tools and methods I’ve used |
-| --- | --- |
-| <img src="assets/icons/lucide/code-xml.svg" width="20" alt=""> Languages | Python, C++, TypeScript, JavaScript, SQL |
-| <img src="assets/icons/lucide/brain-circuit.svg" width="20" alt=""> Machine learning & deep learning | scikit-learn, XGBoost, TensorFlow, MobileNetV2 |
-| <img src="assets/icons/lucide/messages-square.svg" width="20" alt=""> AI assistants | Document retrieval, source attribution, rule-based guidance |
-| <img src="assets/icons/lucide/chart-no-axes-combined.svg" width="20" alt=""> Data science & analytics | NumPy, pandas, Matplotlib, time series, clustering |
-| <img src="assets/icons/lucide/panels-top-left.svg" width="20" alt=""> Backend & full stack | FastAPI, React, Next.js, Streamlit |
-| <img src="assets/icons/lucide/database.svg" width="20" alt=""> Databases | PostgreSQL, Prisma, Supabase |
-| <img src="assets/icons/lucide/cloud.svg" width="20" alt=""> DevOps & cloud | Git, GitHub, Vercel |
-
-**Currently exploring** · Generative AI and agentic AI.
-
-## <img src="assets/icons/folder.svg" width="21" alt=""> `04 /` Featured projects
-
-### `01` [Krishi Mitra AI 2](https://github.com/AtharvaPatil7967/Krishi-Mitra-AI-2)
-
-**Applied AI for agriculture** · Flagship project
-
-![Illustration of a seedling above rows of farmland at sunrise](assets/projects/krishi-mitra.svg)
-
-A farmer deciding when to sell needs to weigh market prices against transport costs. I built a decision-support tool that lets farmers test those trade-offs using historical market data and their own assumptions.
-
-- Replay historical forecasts for Pune district markets and compare selling scenarios.
-- Estimate irrigation needs and compare crop costs against expected returns.
-- Screen leaf images in a research prototype that can withhold an uncertain result.
-- Look up agricultural guidance with citations. The interface supports English, Hindi and Marathi.
-
-`Python` `FastAPI` `scikit-learn` `XGBoost` `React` `TypeScript`
-
-### `02` [RoutineOS 2.0](https://github.com/AtharvaPatil7967/RoutineOS---2.0)
-
-**Personal productivity & behavioral analytics**
-
-![Illustration of a clock between a crescent moon and a sun on intersecting orbits](assets/projects/routineos.svg)
-
-A weekly total can hide the gap between a plan and what actually happened. I built RoutineOS to compare daily plans with recorded activity and use that evidence to plan the next week.
-
-- Log study sessions and sleep alongside daily routines.
-- Compare planned and recorded activity on a calendar.
-- Track streaks for individual activities.
-- Compare one week with the previous week to spot changes in study time.
-
-`TypeScript` `Next.js` `React` `Prisma` `PostgreSQL`
-
-### `03` [Cracking the Daily](https://github.com/AtharvaPatil7967/cracking-the-daily)
-
-**Data structures & algorithms**<br>
-Public repository
-
-![Illustration of a path connecting five blocks between code brackets](assets/projects/cracking-the-daily.svg)
-
-I aim to solve one problem a day. To make earlier solutions easier to revisit, I keep each C++ implementation beside its problem statement and index the collection by topic.
-
-- Trace pointer changes in [linked lists](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/main/0002-add-two-numbers).
-- Revisit how to find [the median of two sorted arrays](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/main/0004-median-of-two-sorted-arrays).
-- Browse patterns across hash tables, sliding windows and dynamic programming.
-
-**95 distinct problems** as of 27 December 2026, counting each numbered folder with a C++ file and README once.
-
-`C++` `Git` `GitHub`
-
-## <img src="assets/icons/award.svg" width="21" alt=""> `05 /` Awards & project competitions
-
-**Second Place** · INNOVERSE: Build the Future<br>
-Krishi Mitra AI · IEEE Student Branch, MMCOE · 11 October 2025
-
-**Third Rank** · Mindstorm 2K25 — Project Competition<br>
-Intelligent Customer Segmentation Dashboard · MMCOE · 26 April 2025
-
-## <img src="assets/icons/lucide/briefcase-business.svg" width="20" alt=""> `06 /` Professional experience
-
-**MCAD Solution** · AI/ML Developer Intern — CAD Automation<br>
-5 January 2026 to 5 March 2026
-
-I worked on AI/ML applications for CAD automation, including engineering drawing generation in SolidWorks and CATIA workflows. My work focused on dimensional accuracy and tolerances.
-
-## <img src="assets/icons/lucide/users-round.svg" width="20" alt=""> `07 /` Hackathon participation
-
-- **Smart India Hackathon 2025** · Internal Hackathon Participant<br>MMCOE, Pune · 19–20 September 2025
-- **InnoHack 2.0** · Participant<br>Vishwakarma Institute of Technology, Pune · 30–31 July 2025
-
-## <img src="assets/icons/mail.svg" width="21" alt=""> `08 /` Connect
-
-[GitHub](https://github.com/AtharvaPatil7967) · [LinkedIn](https://www.linkedin.com/in/atharva-patil-732055374/)
