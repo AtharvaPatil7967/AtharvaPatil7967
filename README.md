@@ -28,7 +28,7 @@ Marathwada Mitra Mandal's College of Engineering, Pune
   <img width="100%" src="assets/statistics/statistics-light.svg" alt="451 contributions across 56 active days. Current streak 2 days, longest 11. Public peak 29 on 20 Sep 2026. Daily average 1.23. Public repositories 11, stars 0, forks 0, authored PRs 4 and issues 0.">
 </picture>
 
-I averaged **8.05 contributions per active day**. The public calendar places one September 2026 contribution a day earlier than GraphQL. [How the dates were reconciled](docs/PHASE_3_REPORT.md)
+I averaged **8.05 contributions per active day**.
 
 <picture>
   <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="assets/statistics/monthly-activity-mobile-dark.svg">
