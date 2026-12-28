@@ -1,0 +1,113 @@
+name: Refresh public profile
+
+on:
+  schedule:
+    - cron: '17 2 * * *' # 02:17 UTC / 07:47 IST
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Commit validated changes to main if writes are enabled
+        required: false
+        type: boolean
+        default: false
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, dev/ai-command-center-phase-1]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && 'refresh' || github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    outputs:
+      patch: ${{ steps.prepare.outputs.digest }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+      - name: Test checked-in profile offline
+        run: python -m unittest discover -s tests
+      - name: Verify API access and build the staged profile
+        if: github.event_name != 'pull_request' && github.repository == 'AtharvaPatil7967/AtharvaPatil7967'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -u -m scripts.update_profile --verify-repeat
+      - name: Prepare a patch only when authorized and changed
+        id: prepare
+        if: >-
+          github.repository == 'AtharvaPatil7967/AtharvaPatil7967' &&
+          github.ref == 'refs/heads/main' &&
+          vars.PROFILE_WRITES_ENABLED == 'true' &&
+          (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish))
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --check
+          git diff --binary --full-index -- README.md assets/contributions assets/statistics > "$RUNNER_TEMP/profile.patch"
+          if [[ -s "$RUNNER_TEMP/profile.patch" ]]; then
+            echo "digest=$(sha256sum "$RUNNER_TEMP/profile.patch" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          else
+            echo 'Already up to date.'
+          fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: steps.prepare.outputs.digest != ''
+        with:
+          name: profile-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/profile.patch
+          if-no-files-found: error
+          retention-days: 1
+
+  commit:
+    needs: validate
+    if: >-
+      needs.validate.outputs.patch != '' &&
+      github.repository == 'AtharvaPatil7967/AtharvaPatil7967' &&
+      github.ref == 'refs/heads/main' &&
+      vars.PROFILE_WRITES_ENABLED == 'true' &&
+      (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: profile-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/verified
+      - name: Check digest, paths and bot identity
+        shell: bash
+        env:
+          DIGEST: ${{ needs.validate.outputs.patch }}
+        run: |
+          set -euo pipefail
+          patch="$RUNNER_TEMP/verified/profile.patch"
+          [[ "$DIGEST" =~ ^[0-9a-f]{64}$ ]]
+          echo "$DIGEST  $patch" | sha256sum --check
+          git apply --index --whitespace=error "$patch"
+          git diff --cached --check
+          [[ -z "$(git diff --cached --name-only --diff-filter=ACDRTUXB)" ]]
+          while IFS= read -r -d '' file; do
+            [[ "$file" =~ ^(README\.md|assets/contributions/contribution-(static-)?(dark|light)\.svg|assets/statistics/(statistics|monthly-activity|recent-activity|languages|consistency)-(mobile-)?(dark|light)\.svg)$ ]] || exit 1
+          done < <(git diff --cached --name-only -z)
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public GitHub profile metrics'
+      - name: Fast-forward main only
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/main

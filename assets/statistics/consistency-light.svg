@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 355" role="img" aria-labelledby="title desc">
+<title id="title">Consistency</title><desc id="desc">28 Dec 2025 – 28 Dec 2026. 56 active days and 310 inactive. Mon 11, Tue 8, Wed 6, Thu 9, Fri 6, Sat 8, Sun 8</desc>
+<style>text{font-family:system-ui,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x=".75" y=".75" width="798.5" height="353.5" rx="20" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="1.5"/>
+<path d="M12 2a10 10 0 1 0 10 10H12zM15 2v7h7a10 10 0 0 0-7-7z" transform="translate(27 24)" fill="none" stroke="#087D73" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="67" y="46" font-size="28" font-weight="650" class="" fill="#182330" text-anchor="start">Consistency</text>
+<text x="772" y="45" font-size="20" font-weight="450" class="" fill="#46576A" text-anchor="end">28 Dec 2025 – 28 Dec 2026</text>
+<text x="142" y="96" font-size="22" font-weight="450" class="" fill="#46576A" text-anchor="middle">Active share</text>
+<circle cx="142" cy="198" r="72" stroke="#D4DDE6" fill="none" stroke-width="16"/><circle cx="142" cy="198" r="72" stroke="#087D73" fill="none" stroke-width="16" stroke-dasharray="69.218041 452.389342" transform="rotate(-90 142 198)"/>
+<text x="142" y="209" font-size="32" font-weight="660" class="" fill="#182330" text-anchor="middle">15.3%</text>
+<text x="142" y="324" font-size="22" font-weight="600" class="" fill="#087D73" text-anchor="middle">56 active</text>
+<path d="M267 79V328" fill="none" stroke="#D4DDE6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="532" y="96" font-size="22" font-weight="450" class="" fill="#46576A" text-anchor="middle">Active days by weekday</text>
+<path d="M304 254H765" fill="none" stroke="#D4DDE6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="318.000" y="142.000" width="34.000" height="112.000" rx="5" fill="#147C33"/>
+<text x="335" y="130" font-size="21" font-weight="600" class="small" fill="#182330" text-anchor="middle">11</text>
+<text x="335" y="282" font-size="19" font-weight="450" class="tick" fill="#46576A" text-anchor="middle">Mon</text>
+<rect x="384.000" y="172.545" width="34.000" height="81.455" rx="5" fill="#087D73"/>
+<text x="401" y="160.545" font-size="21" font-weight="600" class="small" fill="#182330" text-anchor="middle">8</text>
+<text x="401" y="282" font-size="19" font-weight="450" class="tick" fill="#46576A" text-anchor="middle">Tue</text>
+<rect x="450.000" y="192.909" width="34.000" height="61.091" rx="5" fill="#087D73"/>
+<text x="467" y="180.909" font-size="21" font-weight="600" class="small" fill="#182330" text-anchor="middle">6</text>
+<text x="467" y="282" font-size="19" font-weight="450" class="tick" fill="#46576A" text-anchor="middle">Wed</text>
+<rect x="516.000" y="162.364" width="34.000" height="91.636" rx="5" fill="#087D73"/>
+<text x="533" y="150.364" font-size="21" font-weight="600" class="small" fill="#182330" text-anchor="middle">9</text>
+<text x="533" y="282" font-size="19" font-weight="450" class="tick" fill="#46576A" text-anchor="middle">Thu</text>
+<rect x="582.000" y="192.909" width="34.000" height="61.091" rx="5" fill="#087D73"/>
+<text x="599" y="180.909" font-size="21" font-weight="600" class="small" fill="#182330" text-anchor="middle">6</text>
+<text x="599" y="282" font-size="19" font-weight="450" class="tick" fill="#46576A" text-anchor="middle">Fri</text>
+<rect x="648.000" y="172.545" width="34.000" height="81.455" rx="5" fill="#087D73"/>
+<text x="665" y="160.545" font-size="21" font-weight="600" class="small" fill="#182330" text-anchor="middle">8</text>
+<text x="665" y="282" font-size="19" font-weight="450" class="tick" fill="#46576A" text-anchor="middle">Sat</text>
+<rect x="714.000" y="172.545" width="34.000" height="81.455" rx="5" fill="#087D73"/>
+<text x="731" y="160.545" font-size="21" font-weight="600" class="small" fill="#182330" text-anchor="middle">8</text>
+<text x="731" y="282" font-size="19" font-weight="450" class="tick" fill="#46576A" text-anchor="middle">Sun</text>
+<text x="534" y="325" font-size="21" font-weight="450" class="" fill="#46576A" text-anchor="middle">310 inactive   ·   366 calendar days</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 122">
+  <title>GitHub analytics design placeholder without data</title>
+  <defs>
+    <pattern id="cells" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="12" height="12" rx="3" fill="#25333e"/></pattern>
+    <linearGradient id="edge"><stop stop-color="#39D353"/><stop offset=".52" stop-color="#14B8A6"/><stop offset="1" stop-color="#58A6FF"/></linearGradient>
+  </defs>
+  <rect width="900" height="122" rx="16" fill="#0D1117"/>
+  <path stroke="url(#edge)" stroke-width="3" d="M24 2H876"/>
+  <g font-family="Consolas,monospace" font-size="31" font-weight="bold">
+    <text x="32" y="45" fill="#58A6FF">&gt;_ ANALYTICS</text>
+    <text x="866" y="45" text-anchor="end" fill="#c9d1d9">PLACEHOLDER</text>
+    <path d="M32 64H868" stroke="#344455"/>
+    <text x="32" y="103" fill="#e6edf3">Weekly activity —</text>
+    <text x="866" y="103" text-anchor="end" fill="#e6edf3">Languages  —</text>
+  </g>
+</svg>
