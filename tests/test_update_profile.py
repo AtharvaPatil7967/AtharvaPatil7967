@@ -51,8 +51,9 @@ class RefreshTests(TestCase):
         once = self.contents()
         self.assertEqual([], pipeline.refresh(self.root))
         self.assertEqual(once, self.contents())
-        self.assertEqual(once[pipeline.README].split(b"<!-- profile:end -->")[1],
-                         self.original[pipeline.README].split(b"<!-- profile:end -->")[1])
+        for marker, side in ((pipeline.BEGIN, 0), (pipeline.END, 1)):
+            self.assertEqual(once[pipeline.README].split(marker.encode())[side],
+                             self.original[pipeline.README].split(marker.encode())[side])
 
     def test_full_week_dry_run(self):
         self.source.return_value = snapshot(371)

@@ -1,4 +1,4 @@
-"""Offline checks for the Phase 4 public profile."""
+"""Offline checks for the public profile layout, links and assets."""
 from hashlib import sha256
 from pathlib import Path
 import re
@@ -18,8 +18,8 @@ class ProfileTests(TestCase):
     def test_project_order_and_visibility(self):
         projects = README.split("Featured projects\n", 1)[1].split("\n## ", 1)[0]
         titles = re.findall(r"^### (.+)$", projects, re.M)
-        self.assertEqual(titles, [f"`01` [Krishi Mitra AI 2]({KRISHI})", f"`02` [RoutineOS 2.0]({ROUTINE})",
-                                  f"`03` [Cracking the Daily]({DAILY})"])
+        self.assertEqual(titles, [f"[Krishi Mitra AI 2]({KRISHI})", f"[RoutineOS 2.0]({ROUTINE})",
+                                  f"[Cracking the Daily]({DAILY})"])
         sections = projects.split("\n### ")[1:]
         for section in sections[:2]:
             self.assertNotRegex(section.split("\n", 1)[1], r"https?://|\bhref=|\]\((?!assets/projects/)")
@@ -34,28 +34,32 @@ class ProfileTests(TestCase):
         self.assertEqual(sha256(avatar.read_bytes()).hexdigest(),
                          "a977bda2b60310ac5e89cd4e401c695c4f2b8188bcdf62ff89d46edda0211370")
         self.assertEqual(README.count('src="assets/avatar/atharva.png"'), 1)
-        self.assertIn("AI &amp; Data Science Developer | AI Engineer Aspirant", README)
-        self.assertEqual(README.split("`08 /` Connect")[-1].strip(),
-                         f"[GitHub]({OWNER}) · [LinkedIn]({LINKEDIN})")
+        self.assertTrue(README.startswith("<table>"))
+        header = README.split("</table>", 1)[0]
+        left, right = re.findall(r"<td [^>]*>(.*?)</td>", header, re.S)
+        self.assertIn('src="assets/avatar/atharva.png"', left)
+        self.assertEqual(header.count('align="left" valign="middle"'), 2)
+        for value in ("<h2>Atharva Patil</h2>", "AI &amp; Data Science Developer | AI Engineer Aspirant",
+                      "Pune, Maharashtra, India", "B.E. Artificial Intelligence &amp; Data Science",
+                      "MMCOE, Pune", f'<a href="{OWNER}">GitHub</a>', f'<a href="{LINKEDIN}">LinkedIn</a>'):
+            self.assertIn(value, right)
+            self.assertEqual(README.count(value), 1)
         self.assertEqual(set(re.findall(r'https?://[^\s)"]+', README)),
                          {LINKEDIN, OWNER, KRISHI, ROUTINE, DAILY, DAILY+"/tree/main/0002-add-two-numbers",
                           DAILY+"/tree/main/0004-median-of-two-sorted-arrays"})
 
-    def test_records(self):
-        records = README.split("`05 /`")[1]
-        values = ["Second Place", "INNOVERSE: Build the Future", "Krishi Mitra AI · IEEE Student Branch, MMCOE",
-                  "11 October 2025", "Third Rank", "Mindstorm 2K25 — Project Competition",
-                  "Intelligent Customer Segmentation Dashboard · MMCOE", "26 April 2025",
-                  "MCAD Solution", "AI/ML Developer Intern — CAD Automation",
-                  "5 January 2026 to 5 March 2026", "Hackathon participation",
-                  "Smart India Hackathon 2025", "Internal Hackathon Participant", "19–20 September 2025",
-                  "InnoHack 2.0", "Vishwakarma Institute of Technology, Pune", "30–31 July 2025"]
-        positions = [records.index(v) for v in values]
-        self.assertEqual(positions, sorted(positions))
-        self.assertNotRegex(records.split("Hackathon participation")[1].lower(), r"winner|rank|place|award")
+    def test_section_order_and_removed_records(self):
+        self.assertEqual(re.findall(r"^## <img [^>]+> (.+)$", README, re.M),
+                         ["Contribution calendar", "Technology stack", "Featured projects",
+                          "GitHub intelligence dashboard"])
+        self.assertNotRegex(README.lower(), r"awards|innoverse|mindstorm|professional experience|hackathon|innohack")
+        self.assertLess(README.index("</table>"), README.index("assets/contributions/"))
+        self.assertLess(README.index("assets/contributions/"), README.index("Technology stack"))
+        self.assertLess(README.index("GitHub intelligence dashboard"), README.index("<!-- profile:begin -->"))
+        self.assertTrue(README.rstrip().endswith("<!-- profile:end -->"))
 
     def test_skills_and_assets(self):
-        skills = README.split("`03 /`")[1].split("`04 /`")[0]
+        skills = README.split("Technology stack\n", 1)[1].split("Featured projects\n", 1)[0]
         self.assertEqual(skills.count("assets/icons/lucide/"), 7)
         self.assertIn("Currently exploring", skills)
         self.assertNotIn("%", skills)
@@ -65,7 +69,8 @@ class ProfileTests(TestCase):
         for folder in ("projects", "icons/lucide"):
             for path in (ROOT/"assets"/folder).glob("*.svg"):
                 svg = path.read_text(encoding="utf-8")
-                self.assertIn(path.name, README)
+                if path.name not in {"briefcase-business.svg", "users-round.svg"}:
+                    self.assertIn(path.name, README)
                 self.assertLess(len(svg.encode()), 5000)
                 root = ET.fromstring(svg)
                 self.assertNotRegex(svg.lower(), r"<script|<image|href=|onload|@import|url\((?!#)")
