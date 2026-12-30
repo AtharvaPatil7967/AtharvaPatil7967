@@ -110,7 +110,7 @@ I averaged **7.98 contributions per active day**.
   <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="assets/statistics/recent-activity-mobile-dark.svg">
   <source media="(max-width: 560px)" srcset="assets/statistics/recent-activity-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/statistics/recent-activity-dark.svg">
-  <img width="100%" src="assets/statistics/recent-activity-light.svg" alt="32 contributions from 30 Nov 2026 – 29 Dec 2026. Hollow points show zero days. 14 Dec (8), 18 Dec (2), 27 Dec (9), 28 Dec (9), 29 Dec (4).">
+  <img width="100%" src="assets/statistics/recent-activity-light.svg" alt="32 contributions from 1 Dec 2026 – 30 Dec 2026. Hollow points show zero days. 14 Dec (8), 18 Dec (2), 27 Dec (9), 28 Dec (9), 29 Dec (4).">
 </picture>
 
 <picture>
@@ -124,8 +124,8 @@ I averaged **7.98 contributions per active day**.
   <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="assets/statistics/consistency-mobile-dark.svg">
   <source media="(max-width: 560px)" srcset="assets/statistics/consistency-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/statistics/consistency-dark.svg">
-  <img width="100%" src="assets/statistics/consistency-light.svg" alt="57 active and 310 inactive days (15.53% active). Mon 11, Tue 9, Wed 6, Thu 9, Fri 6, Sat 8, Sun 8.">
+  <img width="100%" src="assets/statistics/consistency-light.svg" alt="57 active and 311 inactive days (15.49% active). Mon 11, Tue 9, Wed 6, Thu 9, Fri 6, Sat 8, Sun 8.">
 </picture>
 
-<sub>Snapshot through 29 Dec 2026 · Activity follows the public calendar. Repository and authorship figures are public totals at retrieval. Language shares measure source bytes.</sub>
+<sub>Snapshot through 30 Dec 2026 · Activity follows the public calendar. Repository and authorship figures are public totals at retrieval. Language shares measure source bytes.</sub>
 <!-- profile:end -->

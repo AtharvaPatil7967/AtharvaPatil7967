@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 346" role="img" aria-labelledby="title desc">
-<title id="title">Monthly contributions</title><desc id="desc">28 Dec 2025 – 29 Dec 2026. Contributions by month, including partial endpoints. Dec 2025 0, Jan 2026 0, Feb 2026 0, Mar 2026 0, Apr 2026 0, May 2026 0, Jun 2026 0, Jul 2026 9, Aug 2026 0, Sep 2026 222, Oct 2026 162, Nov 2026 30, Dec 2026 32</desc>
+<title id="title">Monthly contributions</title><desc id="desc">28 Dec 2025 – 30 Dec 2026. Contributions by month, including partial endpoints. Dec 2025 0, Jan 2026 0, Feb 2026 0, Mar 2026 0, Apr 2026 0, May 2026 0, Jun 2026 0, Jul 2026 9, Aug 2026 0, Sep 2026 222, Oct 2026 162, Nov 2026 30, Dec 2026 32</desc>
 <style>text{font-family:system-ui,sans-serif;font-variant-numeric:tabular-nums}</style>
 <rect x=".75" y=".75" width="498.5" height="344.5" rx="20" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="1.5"/>
 <path d="M3 20h18M5 16V9m7 7V4m7 12v-5" transform="translate(27 24)" fill="none" stroke="#147C33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="67" y="46" font-size="28" font-weight="650" class="" fill="#182330" text-anchor="start">Monthly contributions</text>
-<text x="28" y="79" font-size="21" font-weight="450" class="" fill="#46576A" text-anchor="start">28 Dec 2025 – 29 Dec 2026</text>
+<text x="28" y="79" font-size="21" font-weight="450" class="" fill="#46576A" text-anchor="start">28 Dec 2025 – 30 Dec 2026</text>
 <path d="M72 270H470" fill="none" stroke="#46576A" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="59" y="277" font-size="18" font-weight="450" class="tick" fill="#46576A" text-anchor="end">0</text>
 <path d="M72 222H470" fill="none" stroke="#D4DDE6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
