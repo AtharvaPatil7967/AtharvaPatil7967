@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 327" role="img" aria-labelledby="title desc">
-<title id="title">Last 30 days</title><desc id="desc">1 Dec 2026 – 30 Dec 2026. Daily contributions, hollow points mark zero. 1 Dec 0, 2 Dec 0, 3 Dec 0, 4 Dec 0, 5 Dec 0, 6 Dec 0, 7 Dec 0, 8 Dec 0, 9 Dec 0, 10 Dec 0, 11 Dec 0, 12 Dec 0, 13 Dec 0, 14 Dec 8, 15 Dec 0, 16 Dec 0, 17 Dec 0, 18 Dec 2, 19 Dec 0, 20 Dec 0, 21 Dec 0, 22 Dec 0, 23 Dec 0, 24 Dec 0, 25 Dec 0, 26 Dec 0, 27 Dec 9, 28 Dec 9, 29 Dec 4, 30 Dec 0</desc>
+<title id="title">Last 30 days</title><desc id="desc">2 Dec 2026 – 31 Dec 2026. Daily contributions, hollow points mark zero. 2 Dec 0, 3 Dec 0, 4 Dec 0, 5 Dec 0, 6 Dec 0, 7 Dec 0, 8 Dec 0, 9 Dec 0, 10 Dec 0, 11 Dec 0, 12 Dec 0, 13 Dec 0, 14 Dec 8, 15 Dec 0, 16 Dec 0, 17 Dec 0, 18 Dec 2, 19 Dec 0, 20 Dec 0, 21 Dec 0, 22 Dec 0, 23 Dec 0, 24 Dec 0, 25 Dec 0, 26 Dec 0, 27 Dec 9, 28 Dec 9, 29 Dec 4, 30 Dec 4, 31 Dec 0</desc>
 <style>text{font-family:system-ui,sans-serif;font-variant-numeric:tabular-nums}</style>
 <rect x=".75" y=".75" width="498.5" height="325.5" rx="20" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="1.5"/>
 <path d="M2 12h5l3-9 5 18 3-9h4" transform="translate(27 24)" fill="none" stroke="#0969DA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="67" y="46" font-size="28" font-weight="650" class="" fill="#182330" text-anchor="start">Last 30 days</text>
-<text x="28" y="79" font-size="21" font-weight="450" class="" fill="#46576A" text-anchor="start">32 contributions</text>
+<text x="28" y="79" font-size="21" font-weight="450" class="" fill="#46576A" text-anchor="start">36 contributions</text>
 <path d="M72 270H470" fill="none" stroke="#46576A" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="59" y="277" font-size="18" font-weight="450" class="tick" fill="#46576A" text-anchor="end">0</text>
 <path d="M72 222H470" fill="none" stroke="#D4DDE6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
@@ -13,10 +13,10 @@
 <text x="59" y="181" font-size="18" font-weight="450" class="tick" fill="#46576A" text-anchor="end">6</text>
 <path d="M72 126H470" fill="none" stroke="#D4DDE6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="59" y="133" font-size="18" font-weight="450" class="tick" fill="#46576A" text-anchor="end">9</text>
-<defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#0969DA" stop-opacity=".46"/><stop offset="1" stop-color="#0969DA" stop-opacity=".04"/></linearGradient></defs><path d="M76.00 270.00L89.41 270.00L102.83 270.00L116.24 270.00L129.66 270.00L143.07 270.00L156.48 270.00L169.90 270.00L183.31 270.00L196.72 270.00L210.14 270.00L223.55 270.00L236.97 270.00L250.38 142.00L263.79 270.00L277.21 270.00L290.62 270.00L304.03 238.00L317.45 270.00L330.86 270.00L344.28 270.00L357.69 270.00L371.10 270.00L384.52 270.00L397.93 270.00L411.34 270.00L424.76 126.00L438.17 126.00L451.59 206.00L465.00 270.00L465.0 270H76Z" fill="url(#area)"/>
-<path d="M76.00 270.00L89.41 270.00L102.83 270.00L116.24 270.00L129.66 270.00L143.07 270.00L156.48 270.00L169.90 270.00L183.31 270.00L196.72 270.00L210.14 270.00L223.55 270.00L236.97 270.00L250.38 142.00L263.79 270.00L277.21 270.00L290.62 270.00L304.03 238.00L317.45 270.00L330.86 270.00L344.28 270.00L357.69 270.00L371.10 270.00L384.52 270.00L397.93 270.00L411.34 270.00L424.76 126.00L438.17 126.00L451.59 206.00L465.00 270.00" fill="none" stroke="#0969DA" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#0969DA" stop-opacity=".46"/><stop offset="1" stop-color="#0969DA" stop-opacity=".04"/></linearGradient></defs><path d="M76.00 270.00L89.41 270.00L102.83 270.00L116.24 270.00L129.66 270.00L143.07 270.00L156.48 270.00L169.90 270.00L183.31 270.00L196.72 270.00L210.14 270.00L223.55 270.00L236.97 142.00L250.38 270.00L263.79 270.00L277.21 270.00L290.62 238.00L304.03 270.00L317.45 270.00L330.86 270.00L344.28 270.00L357.69 270.00L371.10 270.00L384.52 270.00L397.93 270.00L411.34 126.00L424.76 126.00L438.17 206.00L451.59 206.00L465.00 270.00L465.0 270H76Z" fill="url(#area)"/>
+<path d="M76.00 270.00L89.41 270.00L102.83 270.00L116.24 270.00L129.66 270.00L143.07 270.00L156.48 270.00L169.90 270.00L183.31 270.00L196.72 270.00L210.14 270.00L223.55 270.00L236.97 142.00L250.38 270.00L263.79 270.00L277.21 270.00L290.62 238.00L304.03 270.00L317.45 270.00L330.86 270.00L344.28 270.00L357.69 270.00L371.10 270.00L384.52 270.00L397.93 270.00L411.34 126.00L424.76 126.00L438.17 206.00L451.59 206.00L465.00 270.00" fill="none" stroke="#0969DA" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="76.00" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
-<text x="76" y="306" font-size="19" font-weight="450" class="" fill="#46576A" text-anchor="middle">1 Dec</text>
+<text x="76" y="306" font-size="19" font-weight="450" class="" fill="#46576A" text-anchor="middle">2 Dec</text>
 <circle cx="89.41" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
 <circle cx="102.83" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
 <circle cx="116.24" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
@@ -27,31 +27,32 @@
 <circle cx="183.31" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
 <circle cx="196.72" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
 <circle cx="210.14" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
-<text x="210.138" y="306" font-size="19" font-weight="450" class="" fill="#46576A" text-anchor="middle">11 Dec</text>
+<text x="210.138" y="306" font-size="19" font-weight="450" class="" fill="#46576A" text-anchor="middle">12 Dec</text>
 <circle cx="223.55" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
-<circle cx="236.97" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
-<circle cx="250.38" cy="142.00" r="6" fill="#0969DA" stroke="#0969DA" stroke-width="2"/>
-<text x="250.379" y="128" font-size="18" font-weight="650" class="" fill="#0969DA" text-anchor="middle">8</text>
+<circle cx="236.97" cy="142.00" r="6" fill="#0969DA" stroke="#0969DA" stroke-width="2"/>
+<text x="236.966" y="128" font-size="18" font-weight="650" class="" fill="#0969DA" text-anchor="middle">8</text>
+<circle cx="250.38" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
 <circle cx="263.79" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
 <circle cx="277.21" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
-<circle cx="290.62" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
-<circle cx="304.03" cy="238.00" r="6" fill="#0969DA" stroke="#0969DA" stroke-width="2"/>
-<text x="304.034" y="224" font-size="18" font-weight="650" class="" fill="#0969DA" text-anchor="middle">2</text>
+<circle cx="290.62" cy="238.00" r="6" fill="#0969DA" stroke="#0969DA" stroke-width="2"/>
+<text x="290.621" y="224" font-size="18" font-weight="650" class="" fill="#0969DA" text-anchor="middle">2</text>
+<circle cx="304.03" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
 <circle cx="317.45" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
 <circle cx="330.86" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
 <circle cx="344.28" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
-<text x="344.276" y="306" font-size="19" font-weight="450" class="" fill="#46576A" text-anchor="middle">21 Dec</text>
+<text x="344.276" y="306" font-size="19" font-weight="450" class="" fill="#46576A" text-anchor="middle">22 Dec</text>
 <circle cx="357.69" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
 <circle cx="371.10" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
 <circle cx="384.52" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
 <circle cx="397.93" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
-<circle cx="411.34" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
+<circle cx="411.34" cy="126.00" r="6" fill="#0969DA" stroke="#0969DA" stroke-width="2"/>
+<text x="411.345" y="112" font-size="18" font-weight="650" class="" fill="#0969DA" text-anchor="middle">9</text>
 <circle cx="424.76" cy="126.00" r="6" fill="#0969DA" stroke="#0969DA" stroke-width="2"/>
 <text x="424.759" y="112" font-size="18" font-weight="650" class="" fill="#0969DA" text-anchor="middle">9</text>
-<circle cx="438.17" cy="126.00" r="6" fill="#0969DA" stroke="#0969DA" stroke-width="2"/>
-<text x="438.172" y="112" font-size="18" font-weight="650" class="" fill="#0969DA" text-anchor="middle">9</text>
+<circle cx="438.17" cy="206.00" r="6" fill="#0969DA" stroke="#0969DA" stroke-width="2"/>
+<text x="438.172" y="192" font-size="18" font-weight="650" class="" fill="#0969DA" text-anchor="middle">4</text>
 <circle cx="451.59" cy="206.00" r="6" fill="#0969DA" stroke="#0969DA" stroke-width="2"/>
 <text x="451.586" y="192" font-size="18" font-weight="650" class="" fill="#0969DA" text-anchor="middle">4</text>
 <circle cx="465.00" cy="270.00" r="4.5" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
-<text x="465" y="306" font-size="19" font-weight="450" class="" fill="#46576A" text-anchor="end">30 Dec</text>
+<text x="465" y="306" font-size="19" font-weight="450" class="" fill="#46576A" text-anchor="end">31 Dec</text>
 </svg>
